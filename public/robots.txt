@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luxure-details-soheil.netlify.app/sitemap.xml

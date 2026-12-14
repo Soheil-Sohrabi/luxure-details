@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Street concept renderer (dev tool, not part of the site)</title>
+<style>body { margin: 0; background: #111; color: #aaa; font: 13px system-ui; } canvas.gl { position: absolute; left: -9999px; } #out { width: 960px; display: block; margin: 12px; }</style></head>
+<body>
+  <!-- Concept still for the street film: our 911 split into body + four wheels, drifting on a wet night road.
+       ?paint=silver|red|black &sub=32 (motion-blur subframes) &i=N posts the frame to the sink -->
+  <canvas class="gl"></canvas><canvas id="out"></canvas><p id="status">loading</p>
+  <script type="module" src="./concept.js"></script>
+</body></html>

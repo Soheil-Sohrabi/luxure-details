@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Still renderer (dev tool, not part of the site)</title>
+<style>body { margin: 0; background: #111; color: #aaa; font: 13px system-ui; } canvas.gl { position: absolute; left: -9999px; } #out { width: 640px; display: block; margin: 12px; }</style></head>
+<body>
+  <!-- One still from the hero scene: ?cam=x,y,z&at=x,y,z&rot=r&paint=i&fov=f&w=1600&h=1000&i=N posts it to the frame sink as frames/N.jpg -->
+  <canvas class="gl"></canvas><canvas id="out"></canvas><p id="status">loading</p>
+  <script type="module" src="./still.js"></script>
+</body></html>

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>GPU probe (dev tool)</title></head>
+<body><canvas width="7680" height="4320"></canvas>
+<script type="module">
+  // which GPU does this browser give WebGL, and can it hold an 8K drawing buffer?
+  const gl = document.querySelector('canvas').getContext('webgl2', { powerPreference: 'high-performance', preserveDrawingBuffer: true, antialias: false });
+  const ext = gl.getExtension('WEBGL_debug_renderer_info');
+  const msg = [gl.getParameter(ext.UNMASKED_RENDERER_WEBGL), gl.drawingBufferWidth + 'x' + gl.drawingBufferHeight, 'maxtex ' + gl.getParameter(gl.MAX_TEXTURE_SIZE), 'floatbuf ' + !!gl.getExtension('EXT_color_buffer_float'), 'floatblend ' + !!gl.getExtension('EXT_float_blend')].join(' | ');
+  await fetch('http://127.0.0.1:5198/log', { method: 'POST', body: msg });
+  document.title = 'done';
+</script></body></html>
